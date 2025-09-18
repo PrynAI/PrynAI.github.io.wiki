@@ -39,6 +39,11 @@ while True:
 
 ### Structured output logic: 
 
+* LangChain’s prebuilt ReAct agent create_agent() handles structured output automatically. The user sets their desired structured output schema, and when the model generates the structured data, it’s captured, validated, and returned in the 'structured_response' key of the agent’s state.
+
+
+
+
 # Langchain-core 1.0
 ### Package Installation
 * pip install --pre -U langchain-core
