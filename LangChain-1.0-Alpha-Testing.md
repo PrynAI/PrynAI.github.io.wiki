@@ -35,8 +35,9 @@ while True:
     )
     print(response['messages'][-1].content
 ```
-### You can find implementation of this code under section approach 3 at:https://github.com/PrynAI/PrynAI-LangGraph-Agents/blob/main/All-Agents-Notebooks/question_answering_agent.ipynb
+### You can find implementation of this code under section approach 3 at: https://github.com/PrynAI/PrynAI-LangGraph-Agents/blob/main/All-Agents-Notebooks/question_answering_agent.ipynb
 
+### Structured output logic: 
 
 # Langchain-core 1.0
 ### Package Installation
