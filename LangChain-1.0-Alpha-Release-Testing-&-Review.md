@@ -155,6 +155,8 @@ Why did the agent fail to trigger error handling via a tool message and prompt t
 ### Core Addition
 * .content_blocks property in "messages"
 
+https://docs.langchain.com/oss/python/langchain/messages#standard-content-blocks
+
 # LangGraph 1.0
 ### Package Installation:
 * pip install --pre -U langgraph
