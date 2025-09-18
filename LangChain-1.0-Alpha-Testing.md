@@ -122,11 +122,11 @@ agent.invoke({
 })
 
 ```
-* Screenshot of code run output
+### Screenshot of code run output
 
 <img width="2039" height="183" alt="image" src="https://github.com/user-attachments/assets/062fa6f4-6ca8-456f-9654-6409d5e1845b" />
 
-* Expected Response
+### Expected Response
 ```
 ================================= Tool Message =================================
 Name: ProductRating
